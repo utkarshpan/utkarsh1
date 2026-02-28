@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MarketScope – Product Market Analysis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📊 MarketScope</h1>
+  <p>Search any product to view market price and compare easily</p>
+
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search product (perfume, phone, laptop)">
+    <button onclick="searchProduct()">Search</button>
+  </div>
+
+  <table id="resultsTable">
+    <thead>
+      <tr>
+        <th>Product Name</th>
+        <th>Brand</th>
+        <th>Price (₹)</th>
+        <th>Rating</th>
+        <th>Stock</th>
+      </tr>
+    </thead>
+    <tbody id="results">
+      <!-- Data will come here -->
+    </tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
